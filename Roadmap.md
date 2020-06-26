@@ -5,9 +5,15 @@ This will turn possible we contruct a struct in json used by code easy extension
 * Tree manager
 * Properties editor
 * Modal
+  * Resizable
+  * Custom footer buttons
+  * Draggable
+  * Maximizable
 * Home page
 * Tabs manager
 * Context menu
+* Output panel
+* Basic audit for almost all items
 ### Native cross platform aplication(Code easy extension)
-This will generete and run the code in the device of the user
+This will generete and run the code in the user device
   
