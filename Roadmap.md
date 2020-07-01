@@ -33,6 +33,7 @@ This will turn possible we construct a struct in JSON used by code easy extensio
 * Properties editor
   * Fields: 
     * Expression
+      * Mapping objects to more fields
     * Number
     * Simple string
     * Big string
@@ -44,9 +45,12 @@ This will turn possible we construct a struct in JSON used by code easy extensio
     * Binary
     * Assign
   * Group of fields
+  * Errors indications
+  * Warnings indications
+  * Focus on render configured
 
 * Modal
-  * Resizable
+  * Re-sizable
   * Custom footer content
   * Draggable
   * Maximizable
