@@ -2,7 +2,7 @@
 This will turn possible we construct a struct in JSON used by code easy extension to generate the node js code
 > For that we need:
 
-* Flow editor
+* **Flow editor**
   * List of logic items like a flow
   * It is possible to drop a item in the board
   * Drag items around the board to arrange them
@@ -15,7 +15,7 @@ This will turn possible we construct a struct in JSON used by code easy extensio
   * Toolbar
     * List of logic items that can be dropped on the editor board
 
-* Tree manager
+* **Tree manager**
   * List of resources in tree view
   * Drag and drop resources between tree items or others components
   * Reorder items
@@ -30,7 +30,7 @@ This will turn possible we construct a struct in JSON used by code easy extensio
   * Drop over a item can be disabled
   * An item can receive a list of possible types to be dropped on it
 
-* Properties editor
+* **Properties editor**
   * Fields: 
     * Expression
       * Mapping objects to more fields
@@ -49,13 +49,13 @@ This will turn possible we construct a struct in JSON used by code easy extensio
   * Warnings indications
   * Focus on render configured
 
-* Modal
+* **Modal**
   * Re-sizable
   * Custom footer content
   * Draggable
   * Maximizable
 
-* Home page
+* **Home page**
   * List of projects
     * Search project by name
     * Delete projects
@@ -64,20 +64,20 @@ This will turn possible we construct a struct in JSON used by code easy extensio
   * Import or export projects
   * Add new project
 
-* Tabs manager
+* **Tabs manager**
   * List of tabs tabs
     * Close button
     * Center click with mouse to close tab
   * Mouse scroll to reveal more tabs when you have many tabs opened
 
-* Context menu
+* **Context menu**
   * List of actions when you right click in some thing
   * Options in the list
     * Disabled options
     * Line separator between options
     * Sub-items
 
-* Output panel
+* **Output panel**
   * Problems
     * Double click in a problem to open it
     * Group problems by actions, routers or something
@@ -86,7 +86,7 @@ This will turn possible we construct a struct in JSON used by code easy extensio
   * Notifications
     * Something that is important to be notified
 
-* Basic audit for almost all items
+* **Basic audit for almost all items**
   * It will keep you a basic summary of the things that are changed
 
 ### Native cross platform application(Code easy extension)
