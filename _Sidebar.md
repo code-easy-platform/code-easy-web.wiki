@@ -1,7 +1,7 @@
-##### Project management
+#### Project management
 * [Roadmap](https://github.com/code-easy-platform/code-easy-web/wiki/Roadmap)
 * [Scope](https://github.com/code-easy-platform/code-easy-web/wiki/Scope)
-##### Documentation
+#### Documentation
 * Pages
   * Home page
   * Editor page
