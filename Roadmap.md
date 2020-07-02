@@ -2,7 +2,7 @@
 This will turn possible we construct a struct in JSON used by code easy extension to generate the node js code
 > For that we need:
 
-* **Flow editor**
+* [**Flow editor**](https://github.com/code-easy-platform/code-easy-web/wiki/Flow-editor)
   * List of logic items like a flow
   * It is possible to drop a item in the board
   * Drag items around the board to arrange them
@@ -15,7 +15,7 @@ This will turn possible we construct a struct in JSON used by code easy extensio
   * Toolbar
     * List of logic items that can be dropped on the editor board
 
-* **Tree manager**
+* [**Tree manager**](https://github.com/code-easy-platform/code-easy-web/wiki/Tree-manager)
   * List of resources in tree view
   * Drag and drop resources between tree items or others components
   * Reorder items
@@ -30,7 +30,7 @@ This will turn possible we construct a struct in JSON used by code easy extensio
   * Drop over a item can be disabled
   * An item can receive a list of possible types to be dropped on it
 
-* **Properties editor**
+* [**Properties editor**](https://github.com/code-easy-platform/code-easy-web/wiki/Properties-editor)
   * Fields: 
     * Expression
       * Mapping objects to more fields
