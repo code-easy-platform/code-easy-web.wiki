@@ -1,5 +1,7 @@
-[Home](https://github.com/code-easy-platform/code-easy-web/wiki)
-[Roadmap](https://github.com/code-easy-platform/code-easy-web/wiki/Roadmap)
+##### Project management
+* [Roadmap](https://github.com/code-easy-platform/code-easy-web/wiki/Roadmap)
+* [Scope](https://github.com/code-easy-platform/code-easy-web/wiki/Scope)
+##### Documentation
 * Pages
   * Home page
   * Editor page
