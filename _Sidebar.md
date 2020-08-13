@@ -17,7 +17,7 @@
     * [Big string](https://github.com/code-easy-platform/code-easy-web/wiki/Big-string-input)
     * [Full big string](https://github.com/code-easy-platform/code-easy-web/wiki/Full-big-string-input)
     * [Selection](https://github.com/code-easy-platform/code-easy-web/wiki/Selection-input)
-    * [Yes/No selecion]()
+    * [Yes/No selecion](https://github.com/code-easy-platform/code-easy-web/wiki/Yes-No-selecion-input)
     * [Expression](https://github.com/code-easy-platform/code-easy-web/wiki/Expression-input)
     * [Assign](https://github.com/code-easy-platform/code-easy-web/wiki/Assign-input)
   * [Modal](https://github.com/code-easy-platform/code-easy-web/wiki/Modal)
