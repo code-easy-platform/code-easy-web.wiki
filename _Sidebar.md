@@ -9,6 +9,7 @@
   * [Flow editor](https://github.com/code-easy-platform/code-easy-web/wiki/Flow-editor)
   * [Tree manager](https://github.com/code-easy-platform/code-easy-web/wiki/Tree-manager)
   * [Properties editor](https://github.com/code-easy-platform/code-easy-web/wiki/Properties-editor)
+    * [Fields group](https://github.com/code-easy-platform/code-easy-web/wiki/Fields-group)
     * [Field wrapper](https://github.com/code-easy-platform/code-easy-web/wiki/Field-wrapper)
     * [View only](https://github.com/code-easy-platform/code-easy-web/wiki/View-only-input)
     * [Simple string](https://github.com/code-easy-platform/code-easy-web/wiki/Simple-string-input)
