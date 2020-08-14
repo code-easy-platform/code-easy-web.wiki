@@ -4,7 +4,7 @@
 
 ### Seu uso
 
-  > Seu principal será para exibição de valores ao usuário, valores este que não desejamos que sejam alterados pelo mesmo.
+  > Seu principal uso será para exibição de valores ao usuário, valores este que não poderão alterados pelo mesmo.
 
 ### Exemplo
 
