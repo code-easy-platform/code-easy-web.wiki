@@ -15,4 +15,18 @@
 
 ### Especificações técnicas
   
-  * 
+  * O componente deve ter no seu lado direito um ícone que alterna se está aberto ou fechado, indicando seu estado
+  * O texto exibido no título do componente deve ser exibido totalmente em caixa alta
+  * O estado que será armazenado no `localstorage` do navegador será apenas um booleano indicando através de uma chave construído pelo título do grupo se o grupo está aberto ou fechado(`true/false`)
+  * Ao abrir um grupo que está fechado deve haver uma transição suave do conteúdo que não estava na tela 
+
+
+
+
+
+
+
+
+
+
+
