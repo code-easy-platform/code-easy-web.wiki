@@ -12,7 +12,7 @@
 
 ### Exemplo
 
-![View only input](https://raw.githubusercontent.com/code-easy-platform/properties-editor/master/docs/components-docs/BooleanPropertiesEditor.png)
+![Boolean](https://raw.githubusercontent.com/code-easy-platform/properties-editor/master/docs/components-docs/BooleanPropertiesEditor.png)
 
 ### Especificações técnicas
   
