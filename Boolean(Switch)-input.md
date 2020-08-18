@@ -1,6 +1,6 @@
 ### Introdução
 
-  > Um dos componente mais básico do editor. Permite a digitação de qualquer tipo de número.
+  > Um dos componente do editor. Permite valores `true` ou `false`.
 
 ### Seu uso
 
