@@ -12,7 +12,7 @@
 
 ### Exemplo
 
-![View only input](https://raw.githubusercontent.com/code-easy-platform/properties-editor/master/docs/components-docs/SimpleStringPropertiesEditor.png)
+![Simple string](https://raw.githubusercontent.com/code-easy-platform/properties-editor/master/docs/components-docs/SimpleStringPropertiesEditor.png)
 
 ### Especificações técnicas
   
