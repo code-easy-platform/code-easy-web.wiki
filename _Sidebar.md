@@ -12,6 +12,7 @@
     * [Fields group](https://github.com/code-easy-platform/code-easy-web/wiki/Fields-group)
     * [Field wrapper](https://github.com/code-easy-platform/code-easy-web/wiki/Field-wrapper)
     * [Default props](https://github.com/code-easy-platform/code-easy-web/wiki/default-props)
+    * [Suggestions](https://github.com/code-easy-platform/code-easy-web/wiki/suggestions)
     * [View only](https://github.com/code-easy-platform/code-easy-web/wiki/View-only-input)
     * [Simple string](https://github.com/code-easy-platform/code-easy-web/wiki/Simple-string-input)
     * [Boolean](https://github.com/code-easy-platform/code-easy-web/wiki/Boolean(Switch)-input)
