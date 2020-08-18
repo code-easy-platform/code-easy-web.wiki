@@ -21,10 +21,6 @@
   * `editNameDisabled` - `boolean`: _Desabilita a edição do campo name, só funciona em casos que o name pode ser editado_
   * `editValueDisabled` - `boolean`: _Desabilita a edição do campo value, só funciona em casos que o value pode ser editado_
   * `suggestions` - `ISuggestion[]`: _Usado para casos que é preciso ter sugestões nos campos, por exemplo, `selections` ou `expressions`_
-  * `nameSuggestions` - `ISuggestion[]`: __
-  * `name` - `string`: __
-  * `name` - `string`: __
-  * `name` - `string`: __
-  * `name` - `string`: __
-  * `name` - `string`: __
-  * `name` - `string`: __
+  * `nameSuggestions` - `ISuggestion[]`: _Usado para casos que é preciso ter sugestões nos campos, por exemplo, `selections` ou `expressions`_
+  * `onPickerNameClick` - `Function`: _Executada sempre que o picker ao lado da expression que representa o `name` é clicado_
+  * `onPickerValueClick` - `Function`: _Executada sempre que o picker ao lado da expression que representa o `value` é clicado_
