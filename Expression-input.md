@@ -22,10 +22,14 @@
   * Deve permitir a indicação de warning
   * Deve permitir auto focus se necessário
   * Deve permitir que seja desabilitado
+  * Deve ter um picker do lado direito da input para acionar se necessário um editor externo
+  * Se o campo estiver desabilitado o picker não deve aparecer na tela
+  * Se o campo estiver desabilitado o ícone de expandir a selection não deve aparecer na tela
   * Deve permitir a seleção de uma sugestões
     * O `dropdown` do campo deve ter busca
     * Deve ser possível desabilitar a seleção de alguma sugestão
     * Com as setas do teclado deve ser possível navegar entre as opções do `dropdown`
+    * Se o campo estiver desabilitado o `dropdown` não deve aparecer na tela
   
 
 
