@@ -12,7 +12,7 @@
 
 ### Exemplo
 
-![View only input](https://raw.githubusercontent.com/code-easy-platform/properties-editor/master/docs/components-docs/YesNoSeletionPropertiesEditor.png)
+![Yes/No selecion input](https://raw.githubusercontent.com/code-easy-platform/properties-editor/master/docs/components-docs/YesNoSeletionPropertiesEditor.png)
 
 ### Especificações técnicas
   
