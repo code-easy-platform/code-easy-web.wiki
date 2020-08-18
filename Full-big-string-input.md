@@ -12,7 +12,7 @@
 
 ### Exemplo
 
-![View only input](https://raw.githubusercontent.com/code-easy-platform/properties-editor/master/docs/components-docs/FullBigStringPropertiesEditor.png)
+![Full big string](https://raw.githubusercontent.com/code-easy-platform/properties-editor/master/docs/components-docs/FullBigStringPropertiesEditor.png)
 
 ### Especificações técnicas
   
