@@ -17,14 +17,14 @@
 ### Especificações técnicas
   
   * Deve permitir somente a edição de expressões
-  * Deve permitir a indicação de erro
-  * Deve permitir a indicação de warning
-  * Deve permitir auto focus se necessário
-  * Deve permitir que seja desabilitado
-  * Deve ter um picker do lado direito da input para acionar se necessário um editor externo
-  * Se o campo estiver desabilitado o picker não deve aparecer na tela
-  * Se o campo estiver desabilitado o ícone de expandir a selection não deve aparecer na tela
-  * Deve permitir a seleção de uma sugestões
+  * Deve permitir a indicação de erro para o `name` e o `value`
+  * Deve permitir a indicação de warning para o `name` e o `value`
+  * Deve permitir auto focus se necessário para o `name` e o `value`
+  * Deve permitir que seja desabilitado para o `name` e o `value`
+  * Deve ter um picker do lado direito da input para acionar se necessário um editor externo para o `name` e o `value`
+  * Se o campo estiver desabilitado o picker não deve aparecer na tela para o `name` e o `value`
+  * Se o campo estiver desabilitado o ícone de expandir a selection não deve aparecer na tela para o `name` e o `value`
+  * Deve permitir a seleção de uma sugestões para o `name` e o `value`
     * O `dropdown` do campo deve ter busca
     * Deve ser possível desabilitar a seleção de alguma sugestão
     * Com as setas do teclado deve ser possível navegar entre as opções do `dropdown`
