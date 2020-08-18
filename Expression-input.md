@@ -8,7 +8,7 @@
 
 ### Seu funcionamento
 
-  > O componente tem um funcionamento simples, assim como os outros campos edição de texto, número ou seleção. Para configurá-lo corretamente basta na definição da propriedade informar no atributo `value` o valor que será exibido na `input`. Confira as demais propriedades que podem ser passadas ao componente [aqui](https://github.com/code-easy-platform/code-easy-web/wiki/default-props). Em alguns casos pode haver sugestões, então pode ser usado, assim como o campo de selection, o atributo `suggestion` para informar uma lista de valores que serão usados para possível seleção dentro do componente.
+  > O componente tem um funcionamento simples, assim como os outros campos edição de texto, número ou seleção. Para configurá-lo corretamente basta na definição da propriedade informar no atributo `value` o valor que será exibido na `input`. Confira as demais propriedades que podem ser passadas ao componente [aqui](https://github.com/code-easy-platform/code-easy-web/wiki/default-props). Em alguns casos pode haver sugestões, então pode ser usado, assim como o campo de selection, o atributo `suggestion` para informar uma lista de valores que serão usados para que seja possível a seleção dentro do componente.
 
 ### Exemplo
 
