@@ -12,7 +12,7 @@
 
 ### Exemplo
 
-![View only input](https://raw.githubusercontent.com/code-easy-platform/properties-editor/master/docs/components-docs/ExpressionPropertiesEditor.png)
+![Expression with suggestions](https://raw.githubusercontent.com/code-easy-platform/properties-editor/master/docs/components-docs/ExpressionaWithSuggestionPropertiesEditor.png)
 
 ### Especificações técnicas
   
