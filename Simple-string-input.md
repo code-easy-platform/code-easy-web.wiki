@@ -16,4 +16,9 @@
 
 ### Especificações técnicas
   
-  * 
+  * Este componente deve utilizar por padrão o `fieldWrapper` para dar alguns comportamentos extras
+  * Deve permitir somente a edição de texto simples
+  * Deve permitir a indicação de erro
+  * Deve permitir a indicação de warning
+  * Deve permitir auto focus se necessário
+  * Deve permitir que seja desabilitado
