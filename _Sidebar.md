@@ -24,6 +24,7 @@
     * [Yes/No selecion](https://github.com/code-easy-platform/code-easy-web/wiki/Yes-No-selecion-input)
     * [Expression](https://github.com/code-easy-platform/code-easy-web/wiki/Expression-input)
     * [Assign](https://github.com/code-easy-platform/code-easy-web/wiki/Assign-input)
+    * [Hidden](https://github.com/code-easy-platform/code-easy-web/wiki/Hidden-field)
   * [Modal](https://github.com/code-easy-platform/code-easy-web/wiki/Modal)
   * [Context menu](https://github.com/code-easy-platform/code-easy-web/wiki/Context-menu)
   * [Output panel](https://github.com/code-easy-platform/code-easy-web/wiki/Output-panel)
