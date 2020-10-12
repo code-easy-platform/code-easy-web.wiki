@@ -3,7 +3,8 @@
 * [Scope](https://github.com/code-easy-platform/code-easy-web/wiki/Scope)
 
 #### Documentation
-* **App web**
+> **App web**
+
     * Pages
         * Home page
         * Editor page
@@ -31,7 +32,7 @@
         * [Context menu](https://github.com/code-easy-platform/code-easy-web/wiki/Context-menu)
         * [Output panel](https://github.com/code-easy-platform/code-easy-web/wiki/Output-panel)
 
-* **App desktop**
+> **App desktop**
     * [Introdução](https://github.com/code-easy-platform/code-easy-web/wiki/Introdução-extension)
     * [Definições](https://github.com/code-easy-platform/code-easy-web/wiki/Definições-extension)
 
