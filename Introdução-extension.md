@@ -4,8 +4,11 @@ A Extension deverá ser um aplicativo desktop responsável por realizar a comuni
 
 ### Como é usado
 
+Você deve instalar este aplicativo na sua máquina e executá-lo. Depois, ao abrir a aplicação web ela irá se conectar automaticamente na extension, permitindo assim que faça builds e rode seus projetos de forma local.
+
 ### Como funciona
 
+A aplicação web vai gerar toda a estrutura em formato JSON, a extension vai interpretar este json e converter para código JavaScript que será executado pelo nodejs.
 
 
 
