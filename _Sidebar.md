@@ -28,3 +28,9 @@
   * [Modal](https://github.com/code-easy-platform/code-easy-web/wiki/Modal)
   * [Context menu](https://github.com/code-easy-platform/code-easy-web/wiki/Context-menu)
   * [Output panel](https://github.com/code-easy-platform/code-easy-web/wiki/Output-panel)
+
+* Extension
+  * [Introdução](https://github.com/code-easy-platform/code-easy-web/wiki/Introducao-extension)
+  * [Definições](https://github.com/code-easy-platform/code-easy-web/wiki/Definicoes-extension)
+
+
