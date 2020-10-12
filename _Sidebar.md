@@ -30,7 +30,7 @@
   * [Output panel](https://github.com/code-easy-platform/code-easy-web/wiki/Output-panel)
 
 * Extension
-  * [Introdução](https://github.com/code-easy-platform/code-easy-web/wiki/Introducao-extension)
-  * [Definições](https://github.com/code-easy-platform/code-easy-web/wiki/Definicoes-extension)
+  * [Introdução](https://github.com/code-easy-platform/code-easy-web/wiki/Introdução-extension)
+  * [Definições](https://github.com/code-easy-platform/code-easy-web/wiki/Definições-extension)
 
 
